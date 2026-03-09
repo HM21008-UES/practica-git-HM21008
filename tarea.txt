@@ -1,0 +1,4 @@
+Nombre: Abi He
+Carnet: HM21008
+Materia: Programación
+Esta es mi primera práctica usando Git y GitHub.
